@@ -6,6 +6,14 @@ Low-effort copy-paste av kommandoer som du har kjørt aksepteres som en gyldig o
 
 ----
 
+# 28.11.2026
+
+Koblet navidrome opp mot sputifu-bruker på [last.fm](https://www.last.fm). 
+Dette gjør at vi kan bruke dem sine API-er. 
+Blant annet kan folk nå sette opp scrobble til sin personlige bruker på last.fm.
+
+Nøkklene ligger i `/home/navidrome/.config/secrets/navidrome.env`
+
 # 23.11.2026
 
 Added these configs to navidrome:

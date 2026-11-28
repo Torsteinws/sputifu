@@ -7,6 +7,7 @@ WantedBy=default.target
 
 [Container]
 Environment=ND_CONFIGFILE=/etc/navidrome/navidrome.toml
+EnvironmentFile=%h/.config/secrets/navidrome.env
 Image=navidrome/navidrome:0.64.2
 Pull=newer
 UserNS=keep-id

@@ -56,6 +56,12 @@ server/scripts/cp-to-server.sh
 sudo systemctl daemon-reload
 ```
 
+## Hemmeligheter
+
+- `/home/navidrome/.config/secrets/navidrome.env`
+    - Innheolder API nøkler til sputifu bruker på [last.fm](https://www.last.fm)
+    - Se [navidrome.env.example](../../server/root/home/navidrome/.config/secrets/navidrome.env.example) for å se eksempel på hva denne filen skal inneholde.
+
 ## Fail2ban
 
 ```bash
