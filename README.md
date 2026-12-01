@@ -6,6 +6,7 @@
     - [Sette opp Soulseek med Nicotine+](./docs/tutorials/soulseek.md)
     - [Sette opp Picard](./docs/tutorials/picard.md)
     - [Sette opp FileZilla](./docs/tutorials/filezilla.md)
+- [Hvordan endre på et album som allerede er lastet opp?](./docs/tutorials/endre-album.md)
 
 ## Regler
 
