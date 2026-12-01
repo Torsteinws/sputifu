@@ -1,5 +1,7 @@
 # Endre et album
 
+Dette er en liten veiledning for hvordan endre et album som allerede er lastet opp til sputifu.
+
 ## En vanlig feil
 
 Sputifu blir vrang hvis du gjør disse to tingene samtidig:
