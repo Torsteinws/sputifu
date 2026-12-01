@@ -27,7 +27,7 @@ Musikk/
 │ └── resultat/      # Filer som har blitt endret av picard
 │
 └── sputifu
-  ├── opplastingkø/  # Filer som du skal laste opp til sputifu
+  ├── filezilla/     # Filer som du skal laste opp til sputifu
   └── server/        # Filer som har blitt lastet opp til sputifu
 ```
 
@@ -57,7 +57,7 @@ Musikk/
     - Album fram film, spill, og TV-serier krever manuelle justeringer.
     - Samlealbum krever ofte justeringer.
 
-10. Flytt albumet fra `picard/resultat` til `sputifu/opplastingkø`.
+10. Flytt albumet fra `picard/resultat` til `sputifu/filezilla`.
 
 11. Last opp albummet med FileZilla.
 
