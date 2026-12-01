@@ -5,9 +5,17 @@
 Vi har ikke noe filpoliti, men vi setter pris på om du laster opp filer av bra kvalitet:
 
 - Helst last opp .flac filer
-    - Minst 16 bit.
-    - 24 bit er veldig flott! Men er ikke et krav.
-        - Mennesker kan ikke høre forskjell på 16 bit og 24 bit, men man må ha 24 bit dersom man skal bruke lydfilen i en produksjon.
+
+    - Helst 16 bit.
+
+    - 24 bit går fint, men er ikke foretrukket.
+
+        **Begrunnelse:** Mennesker kan oftest ikke høre forskjell på 16 bit og 24 bit.  
+         24 bit tar ca 50% mer diskplass, som videre fører til at det går tregere å streame.  
+         Men det fins noen grunner til å velge 24 bit. Velg 24 bit dersom:
+
+        - Du ser for deg at noen ønsker å bruke sangen/albumet i en produksjon.
+        - Sangen/albumet betyr veldig mye for deg, og du ønsker å arkivere det med høyest mulig kvalitet.
 
 ## Navnekonvensjon
 
