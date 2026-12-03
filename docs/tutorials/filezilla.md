@@ -32,6 +32,12 @@ Etter å ha gjort stegene ovenfor kan du enkelt koble deg til sputifu ved å kli
 
 ![Knapp for å koble seg til sputifu](./bilder/filezilla/connect-button.png)
 
+## Anbefalte innstillinger
+
+**Bedre sortering**: ignorer små/store bokstaver når man sorterer filer og mapper.
+
+- **Edit** --> **Settings...** --> **Interface** --> **File lists** --> Endre **Name sorting mode** til **Case insensitive**
+
 ## Tips & Triks
 
 - Trykk på F5 for å friske opp filsystemet til FileZilla.
