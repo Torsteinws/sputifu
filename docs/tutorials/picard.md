@@ -38,12 +38,16 @@ Første gang du starter picard får du opp en wizzard som hjelper deg å sette o
 ### Oppdateringer
 
 1. Windows og Mac:
-    - Huk av på **Check for prgoram updates**
+    - Huk av på **Check for program updates** [^oppdateringer-1]
 2. Alle:
-    - Huk av på **Check for plugin updates**
-    - Huk av på **Check for documentation updates**
+    - Huk av på **Check for plugin updates** [^oppdateringer-2]
+    - Huk av på **Check for documentation updates** [^oppdateringer-2]
 
     ![Picard wizzard - steg 04](./bilder/picard/wizzard-04.png)
+
+[^oppdateringer-1]: Linux-brukere oppdaterer med sin package manager.
+
+[^oppdateringer-2]: Egentlig ikke nødvendig for vårt bruksområde akkurat nå, men det skader ikke å ha det påskrudd.
 
 ## Videre konfigurering
 
@@ -54,10 +58,7 @@ Første gang du starter picard får du opp en wizzard som hjelper deg å sette o
 1. Velg **Standardize artist name variations and name changes**
 2. Huk av på **Always standardize multi-valued artist tags**
 
-Følgende innstillinger gjør at andre alfabeter oversettes til engelsk.  
-Eksempel: Den kjente komponisten 植松 伸夫 vil bli oversatt til Nobuo Uematsu.
-
-Under **Translations**:
+Under **Translations**: [^metadata-oversettelse]
 
 1. Huk av på **Artist names**
 2. Huk av på **Album titles**
@@ -69,12 +70,16 @@ Under **Translations**:
 
     ![Picard options: metadata](./bilder/picard/option-metadata.png)
 
+[^metadata-oversettelse]: Disse innstillinger gjør at andre alfabeter oversettes til engelsk. Eksempel: Den kjente komponisten 植松 伸夫 vil bli oversatt til Nobuo Uematsu.
+
 ### Genres
 
 1. Huk av på **Use genres from MusicBrainz**
-2. Sett **Maximum number of genres** til 20
+2. Sett **Maximum number of genres** til 20 [^sjanger]
 
     ![Picard options: genres](./bilder/picard/option-genres.png)
+
+[^sjanger]: Overkill, men skader ikke...
 
 ### Tags
 
@@ -90,16 +95,20 @@ Under **Translations**:
 
 ### Processing
 
-1. Huk av på **Resize images saved to tags**
+1. Huk av på **Resize images saved to tags** [^cover-art-processing-1]
     - Sett **Maximum width**: 1000
     - Sett **Maximum height**: 1000
 2. Huk av på **Convert images saved to tags**
 3. Huk av på **Convert images saved to files**
-4. Huk av på **Resize images saved to files**
+4. Huk av på **Resize images saved to files** [^cover-art-processing-2]
     - Sett **Maximum width**: 1200
     - Sett **Maximum height**: 1200
 
     ![Picard options: processing](./bilder/picard/option-processing.png)
+
+[^cover-art-processing-1]: Viktig at cover art ikke tar for mye plass. Store filer gjør det tregere å strømme.
+
+[^cover-art-processing-2]: Bildefiler som er større en 20Mb blir automatisk avvist av sputifu (navidrome).
 
 ### Cover Art Archive
 
