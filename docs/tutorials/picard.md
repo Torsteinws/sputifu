@@ -51,7 +51,7 @@ Første gang du starter picard får du opp en wizzard som hjelper deg å sette o
 
 ## Videre konfigurering
 
-Åpne instillinger:
+Åpne innstillinger, og gjør følgende:
 
 ### Metadata
 
