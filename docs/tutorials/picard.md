@@ -13,9 +13,9 @@ Første gang du starter picard får du opp en wizzard som hjelper deg å sette o
 
 ### Organisering av filer
 
-1. Huk av på _«Rename files based on tags (e.g. "Artists -Title.mp3")»_
+1. Huk av på **Rename files based on tags (e.g. "Artists -Title.mp3")**
 
-2. Huk av på _«Move files to a folder structure based on tags»_
+2. Huk av på **Move files to a folder structure based on tags**
 
 3. Velg hvilken mappe som du vil at picard skal lagre resultatet i.
 
@@ -25,21 +25,23 @@ Første gang du starter picard får du opp en wizzard som hjelper deg å sette o
 
 ### Albumbilder
 
-1. Huk av på _«Save cover art as separate image files»_
+1. Huk av på **Save cover art as separate image files**
 
     ![Picard wizzard - steg 02](./bilder/picard/wizzard-02.png)
 
 ### Ekstra metadata
 
-1. Huk av på _«Fetch detailed track relationships (performers, composers, and more)»_
+1. Huk av på **Fetch detailed track relationships (performers, composers, and more)**
 
     ![Picard wizzard - steg 03](./bilder/picard/wizzard-03.png)
 
 ### Oppdateringer
 
-1. **Windows** og **Mac**: Huk av på _«Check for prgoram updates»_
-2. **Alle**: Huk av på _«Check for plugin updates»_
-3. **Alle**: Huk av på _«Check for documentation updates»_
+1. Windows og Mac:
+    - Huk av på **Check for prgoram updates**
+2. Alle:
+    - Huk av på **Check for plugin updates**
+    - Huk av på **Check for documentation updates**
 
     ![Picard wizzard - steg 04](./bilder/picard/wizzard-04.png)
 
@@ -49,65 +51,65 @@ Første gang du starter picard får du opp en wizzard som hjelper deg å sette o
 
 ### Metadata
 
-1. Velg _«Standardize artist name variations and name changes»_
-2. Huk av på _«Always standardize multi-valued artist tags»_
+1. Velg **Standardize artist name variations and name changes**
+2. Huk av på **Always standardize multi-valued artist tags**
 
 Følgende innstillinger gjør at andre alfabeter oversettes til engelsk.  
 Eksempel: Den kjente komponisten 植松 伸夫 vil bli oversatt til Nobuo Uematsu.
 
-Under _«Translations»_:
+Under **Translations**:
 
-1. Huk av på _«Artist names»_
-2. Huk av på _«Album titles»_
-3. Huk av på _«Track titles»_
-4. Sett **English** på _«Preferred locales»_
-5. Huk av på _«Ignore name translation for these language script»_
+1. Huk av på **Artist names**
+2. Huk av på **Album titles**
+3. Huk av på **Track titles**
+4. Sett **English** på **Preferred locales**
+5. Huk av på **Ignore name translation for these language script**
     - Sett feltet til **Latin (100%)**
-6. Huk av på _«Use artist sort name for translation»_
+6. Huk av på **Use artist sort name for translation**
 
     ![Picard options: metadata](./bilder/picard/option-metadata.png)
 
 ### Genres
 
-1. Huk av på _«Use genres from MusicBrainz»_
-2. Sett _«Maximum number of genres»_ til 20
+1. Huk av på **Use genres from MusicBrainz**
+2. Sett **Maximum number of genres** til 20
 
     ![Picard options: genres](./bilder/picard/option-genres.png)
 
 ### Tags
 
-1. Huk av på _«Fix missing seekpoints for FLAC files»_
+1. Huk av på **Fix missing seekpoints for FLAC files**
 
     ![Picard options: tags](./bilder/picard/option-tags.png)
 
 ### Cover Art
 
-1. Huk av på _«Overwrite the file if it already exists»_
+1. Huk av på **Overwrite the file if it already exists**
 
     ![Picard options: cover art](./bilder/picard/option-cover-art.png)
 
 ### Processing
 
-1. Huk av på _«Resize images saved to tags»_
-    - Sett _«Maximum width»_: 1000
-    - Sett _«Maximum height»_: 1000
-2. Huk av på _«Convert images saved to tags»_
-3. Huk av på _«Convert images saved to files»_
-4. Huk av på _«Resize images saved to files»_
-    - Sett _«Maximum width»_: 1200
-    - Sett _«Maximum height»_: 1200
+1. Huk av på **Resize images saved to tags**
+    - Sett **Maximum width**: 1000
+    - Sett **Maximum height**: 1000
+2. Huk av på **Convert images saved to tags**
+3. Huk av på **Convert images saved to files**
+4. Huk av på **Resize images saved to files**
+    - Sett **Maximum width**: 1200
+    - Sett **Maximum height**: 1200
 
     ![Picard options: processing](./bilder/picard/option-processing.png)
 
 ### Cover Art Archive
 
-1. Velg _«Full size»_ på _«Only use images of at most the following size»_
+1. Velg **Full size** på **Only use images of at most the following size**
 
     ![Picard options: processing](./bilder/picard/option-cover-art-archive.png)
 
 ### Scripting
 
-1. Huk av på _«Enable Tagger Script(s)»_
+1. Huk av på **Enable Tagger Script(s)**
 
 2. Lim inn:
 
@@ -135,7 +137,7 @@ Under _«Translations»_:
 
 ### Lagre
 
-Lagre endringene du har gjort så langt ved å trykke på _«Make It So!»_
+Lagre endringene du har gjort så langt ved å trykke på **Make It So!**
 
 ### Standardisering av filnavn
 
@@ -181,10 +183,10 @@ Lagre endringene du har gjort så langt ved å trykke på _«Make It So!»_
     %_track_filename%
     ```
 
-4. Lagre scriptet som _«Sputifu navnekonvensjon»_
+4. Lagre scriptet som **Sputifu navnekonvensjon**
 
     ![Picard options: file naming scripts - steg 3](./bilder/picard/option-filenaming-03.png)
 
-5. Trykk på _«Ja»_ til å aktivere scriptet nå.
+5. Trykk på **Ja** til å aktivere scriptet nå.
 
     ![Picard options: file naming scripts - steg 4](./bilder/picard/option-filenaming-04.png)
