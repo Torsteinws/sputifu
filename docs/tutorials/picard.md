@@ -17,7 +17,9 @@ Første gang du starter picard får du opp en wizzard som hjelper deg å sette o
 
 2. Huk av på _«Move files to a folder structure based on tags»_
 
-3. Velg hvilken mappe som du vil at picard skal lagre resultatet i. - Anbefaler at mappen slutter med `picard/resultat`
+3. Velg hvilken mappe som du vil at picard skal lagre resultatet i.
+
+    - Hvis du følger [anbefalt mappestruktur](./opplaste-album.md#mappestruktur), så velger du mappen `picard/resultat`
 
     ![Picard wizzard - steg 01](./bilder/picard/wizzard-01.png)
 
