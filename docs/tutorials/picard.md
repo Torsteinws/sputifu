@@ -94,6 +94,9 @@ Under _«Translations»_:
     - Sett _«Maximum height»_: 1000
 2. Huk av på _«Convert images saved to tags»_
 3. Huk av på _«Convert images saved to files»_
+4. Huk av på _«Resize images saved to files»_
+    - Sett _«Maximum width»_: 1200
+    - Sett _«Maximum height»_: 1200
 
 ### Cover Art Archive
 
