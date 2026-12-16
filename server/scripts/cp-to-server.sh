@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+if [[ "$(hostname)" != "sputifu" ]]; then
+    echo "ERROR: hostname is not sputifu"
+    exit 1
+fi
+
 SCRIPT_DIR=$(dirname "$(readlink -f "$0")")
 REPO_ROOT_MIRROR="$SCRIPT_DIR/../root"
 
