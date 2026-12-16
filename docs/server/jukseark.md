@@ -3,7 +3,7 @@
 - Merk at noen av disse kommandoene er kanskje litt rare...(?)  
   Dette skyldes sannsynligvis av at vi migrerte fra systembruker til vanlig bruker, og ikke gjorde en komplett og perfekt migrasjon.
 
-## Se 
+## Navidrome
 
 - Se status
 
@@ -35,7 +35,10 @@ navidrome-stop
 navidrome-stop
 ```
 
-## Bruker
+- Start et interaktivt shell i navidrome containeren
+```bash
+navidrome-container
+```
 
 - Bytt til navidrome brukeren
 
