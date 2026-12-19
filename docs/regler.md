@@ -35,7 +35,27 @@ Dersom albumet kommer fra film, spill eller en TV-serie, så bytter man ut `arti
 
 For å være konsekvent, gjelder dette også for film/spill/tv som ikke er del av en franchise.
 
-**Eksempel:** `Interstellar/2014 - Interstellar`
+**Eksempel:** `Interstellar/2014 - Interstellar/`
+
+### Album med flere artister
+
+Følgende gjelder for album med flere artister, og som ikke er del av en film, spill eller TV-serie:
+
+Hvis albumet er **åpenbart uten tvil** en del av en albumserie, så bytter man ut **artist** med **serie-navn**.
+
+**Eksempel:** `Eurovision Song Contest/2026 - Eurovision Song Contest 2026/`
+
+**Eksempel:** `Hits For Kids/2000 - Hits For Kids 4/`
+
+**Eksempel:** `Hver gang vi møtes/2026 - Hver gang vi møtes 2026/`
+
+Hvis albumet har flere artister, og er **ikke åpenbart** i en albumserie, så bytter man ut **artist** med **Various Artists**.
+
+**Eksempel:** `Various Artists/2021 - Disney Summer Songs/`
+
+**Eksempel:** `Various Artists/2018 - The Best Hits of the 80s/`
+
+Dersom man er i tvil, er det best å putte albumet i `Various Artists`.
 
 ### Andre detaljer
 
